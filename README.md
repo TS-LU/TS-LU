@@ -12,7 +12,7 @@
 
 - [EventLetter](https://github.com/TS-LU/eventletter): self-hosted events, date polls and newsletters for clubs, companies and teams. AGPL-3.0. [Website](https://eventletter.org) · [Live demo](https://demo.eventletter.org)
 - [PubliLeaf](https://github.com/TS-LU/publileaf-plugin): WordPress plugin that gives a finished book its own page, cover and reading sample. GPL-2.0-or-later.
-- [LinguaCart for WooCommerce](https://github.com/TS-LU/linguacart-for-woocommerce): one product, a storefront in several languages, book editions by language and format. In development, no release yet. GPL-2.0.
+- [LinguaCart for WooCommerce](https://github.com/TS-LU/linguacart-for-woocommerce): one product, a storefront in several languages, book editions by language and format. GPL-2.0-or-later. First release, free on GitHub.
 
 ## Also
 
